@@ -1,5 +1,6 @@
 import click
 
+from kurashi.oura import oura
 from kurashi.zaim import zaim
 
 
@@ -9,6 +10,7 @@ def main() -> None:
 
 
 main.add_command(zaim)
+main.add_command(oura)
 
 
 if __name__ == "__main__":
